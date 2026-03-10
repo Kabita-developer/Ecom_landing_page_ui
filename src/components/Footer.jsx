@@ -113,6 +113,16 @@ const Footer = () => {
                         <a href="#" className="hover:text-white transition-colors">Terms of Service</a>
                     </div>
                 </div>
+
+                {/* Developer Credit */}
+                <div className="mt-8 pt-6 border-t border-white/5 text-center">
+                    <p className="text-xs text-slate-600 tracking-widest font-semibold uppercase">
+                        Developed by{' '}
+                        <span className="text-blue-500/70 hover:text-blue-400 transition-colors cursor-default">
+                            Cricocode Technologies Pvt Ltd
+                        </span>
+                    </p>
+                </div>
             </div>
         </footer>
     );
